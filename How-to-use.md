@@ -5,6 +5,7 @@ How to use pentest tools inside docker image
 Enter to CrackMapExec directory and run:
 
 ```bash
+$ cd /tools/CrackMapExec
 $ pipenv install
 $ pipenv shell
 $ python setup.py install
