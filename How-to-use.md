@@ -2,7 +2,7 @@ How to use pentest tools inside docker image.
 
 ### CrackMapExec
 
-Enter to CrackMapExec directory and run:
+Enter to impacket directory and run:
 
 ```bash
 $ cd /tools/CrackMapExec
