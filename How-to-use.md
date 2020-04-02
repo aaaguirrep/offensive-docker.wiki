@@ -2,7 +2,7 @@ How to use pentest tools inside docker image.
 
 ### CrackMapExec
 
-Enter to impacket directory and run:
+Enter to crackmapexec directory and run:
 
 ```bash
 $ cd /tools/CrackMapExec
@@ -13,7 +13,7 @@ $ cme smb x.x.x.x (Example)
 
 ### Impacket
 
-Enter to SMBMap directory and run:
+Enter to impacket directory and run:
 
 ```bash
 $ cd /tools/impacket
