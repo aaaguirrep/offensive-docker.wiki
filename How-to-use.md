@@ -10,3 +10,15 @@ $ pipenv shell
 $ python setup.py install
 $ cme smb x.x.x.x (Example)
 ```
+
+### Crowbar
+
+Enter to crackmapexec directory and run:
+
+```bash
+$ cd /tools/cracking/crowbar
+$ pipenv --three
+$ pipenv shell
+$ pipenv install paramiko
+$ ./crowbar.py --help
+```
