@@ -22,3 +22,15 @@ $ pipenv shell
 $ pipenv install paramiko
 $ ./crowbar.py --help
 ```
+
+### WAFW00F
+
+Enter to WAFW00F directory and run:
+
+```bash
+$ cd /tools/wafw00f
+$ pipenv --three
+$ pipenv shell
+$ python3 setup.py install
+$ wafw00f -l
+```
