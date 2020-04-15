@@ -34,3 +34,15 @@ $ pipenv shell
 $ python3 setup.py install
 $ wafw00f -l
 ```
+
+### Photon
+
+Enter to Photon directory and run:
+
+```bash
+$ cd /tools/photon
+$ pipenv --three
+$ pipenv install
+$ pipenv run
+$ python3 photon.py
+```
