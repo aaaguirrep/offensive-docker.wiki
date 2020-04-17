@@ -43,6 +43,18 @@ Enter to Photon directory and run:
 $ cd /tools/photon
 $ pipenv --three
 $ pipenv install
-$ pipenv run
+$ pipenv shell
 $ python3 photon.py
+```
+
+### XSStrike
+
+Enter to XSStrike directory and run:
+
+```bash
+$ cd /tools/XSStrike
+$ pipenv --three
+$ pipenv install
+$ pipenv shell
+$ python3 xsstrike.py
 ```
