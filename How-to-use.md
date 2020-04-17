@@ -59,3 +59,15 @@ $ pipenv install
 $ pipenv shell
 $ python3 xsstrike.py
 ```
+
+### GitGraber
+
+Enter to gitGraber directory and run:
+
+```bash
+$ cd /tools/gitGraber
+$ pipenv --three
+$ pipenv install
+$ pipenv shell
+$ python3 gitGraber.py
+```
