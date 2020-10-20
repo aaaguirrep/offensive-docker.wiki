@@ -24,18 +24,6 @@ $ pipenv install paramiko
 $ ./crowbar.py --help
 ```
 
-### WAFW00F
-
-Enter to WAFW00F directory and run:
-
-```bash
-$ cd /tools/discovery/wafw00f
-$ pipenv --three
-$ pipenv shell
-$ python3 setup.py install
-$ wafw00f -l
-```
-
 ### Photon
 
 Enter to Photon directory and run:
